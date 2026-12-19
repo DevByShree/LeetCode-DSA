@@ -1,11 +1,8 @@
 class Solution(object):
     def maxProduct(self, n):
-        digits = []
 
-        while n > 0:
-            digit = n % 10
-            digits.append(digit)
-            n = n// 10
+        digits = [ int(d) for d in str(n)]
 
-            digits.sort(reverse = True)
-        return digits[0] * digits[1]
+        digits.sort()
+
+        return digits[-1] * digits[-2]
