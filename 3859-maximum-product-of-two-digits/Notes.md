@@ -1,1 +1,1 @@
-<h2>maximum-product-of-two-digits Notes</h2><hr>[ Time taken: 1hr 7m 21s ]
+<h2>maximum-product-of-two-digits Notes</h2><hr>[ Time taken: 1hr 42m 37s ]
